@@ -1,0 +1,11 @@
+Order_ID,Date,Product,Category,Region,Quantity,Price
+101,2026-01-05,Laptop,Electronics,Chennai,2,50000
+102,2026-01-08,Mouse,Accessories,Coimbatore,5,500
+103,2026-01-12,Keyboard,Accessories,Madurai,3,1200
+104,2026-02-02,Mobile,Electronics,Chennai,2,20000
+105,2026-02-10,Headphones,Accessories,Salem,4,1500
+106,2026-02-15,Tablet,Electronics,Coimbatore,1,25000
+107,2026-03-01,Laptop,Electronics,Madurai,1,50000
+108,2026-03-10,Mouse,Accessories,Chennai,10,500
+109,2026-03-15,Mobile,Electronics,Salem,3,20000
+110,2026-03-20,Keyboard,Accessories,Coimbatore,5,1200 
